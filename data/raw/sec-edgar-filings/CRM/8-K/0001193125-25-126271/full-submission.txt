@@ -1,0 +1,2887 @@
+<SEC-DOCUMENT>0001193125-25-126271.txt : 20250527
+<SEC-HEADER>0001193125-25-126271.hdr.sgml : 20250527
+<ACCEPTANCE-DATETIME>20250527081104
+ACCESSION NUMBER:		0001193125-25-126271
+CONFORMED SUBMISSION TYPE:	8-K
+PUBLIC DOCUMENT COUNT:		13
+CONFORMED PERIOD OF REPORT:	20250527
+ITEM INFORMATION:		Regulation FD Disclosure
+ITEM INFORMATION:		Financial Statements and Exhibits
+FILED AS OF DATE:		20250527
+DATE AS OF CHANGE:		20250527
+
+FILER:
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Salesforce, Inc.
+		CENTRAL INDEX KEY:			0001108524
+		STANDARD INDUSTRIAL CLASSIFICATION:	SERVICES-PREPACKAGED SOFTWARE [7372]
+		ORGANIZATION NAME:           	06 Technology
+		EIN:				943320693
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			0131
+
+	FILING VALUES:
+		FORM TYPE:		8-K
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	001-32224
+		FILM NUMBER:		25984358
+
+	BUSINESS ADDRESS:	
+		STREET 1:		SALESFORCE TOWER
+		STREET 2:		415 MISSION STREET 3RD FL
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94105
+		BUSINESS PHONE:		415-901-7000
+
+	MAIL ADDRESS:	
+		STREET 1:		SALESFORCE TOWER
+		STREET 2:		415 MISSION STREET 3RD FL
+		CITY:			SAN FRANCISCO
+		STATE:			CA
+		ZIP:			94105
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	SALESFORCE.COM, INC.
+		DATE OF NAME CHANGE:	20190806
+
+	FORMER COMPANY:	
+		FORMER CONFORMED NAME:	SALESFORCE COM INC
+		DATE OF NAME CHANGE:	20000307
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>8-K
+<SEQUENCE>1
+<FILENAME>d866821d8k.htm
+<DESCRIPTION>8-K
+<TEXT>
+<XBRL>
+<?xml version='1.0' encoding='ASCII'?>
+<html xmlns:dei="http://xbrl.sec.gov/dei/2024" xmlns:us-types="http://fasb.org/us-types/2024" xmlns:nonnum="http://www.xbrl.org/dtr/type/non-numeric" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:link="http://www.xbrl.org/2003/linkbase" xmlns:crm="http://www.salesforce.com/20250527" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:utr="http://www.xbrl.org/2009/utr" xmlns:iso4217="http://www.xbrl.org/2003/iso4217" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:ixt="http://www.xbrl.org/inlineXBRL/transformation/2015-02-26" xmlns:ixt-sec="http://www.sec.gov/inlineXBRL/transformation/2015-08-31" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<title>8-K</title>
+<meta http-equiv="Content-Type" content="text/html"/>
+</head>
+   <body><div style="display:none"> <ix:header> <ix:hidden> <ix:nonNumeric name="dei:AmendmentFlag" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-221">false</ix:nonNumeric> <ix:nonNumeric id="Hidden_dei_EntityCentralIndexKey" name="dei:EntityCentralIndexKey" contextRef="duration_2025-05-27_to_2025-05-27">0001108524</ix:nonNumeric> </ix:hidden> <ix:references> <link:schemaRef xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:link="http://www.xbrl.org/2003/linkbase" xlink:type="simple" xlink:href="crm-20250527.xsd" xlink:arcrole="http://www.xbrl.org/2003/linkbase"/> </ix:references> <ix:resources> <xbrli:context id="duration_2025-05-27_to_2025-05-27"> <xbrli:entity> <xbrli:identifier scheme="http://www.sec.gov/CIK">0001108524</xbrli:identifier> </xbrli:entity> <xbrli:period> <xbrli:startDate>2025-05-27</xbrli:startDate> <xbrli:endDate>2025-05-27</xbrli:endDate> </xbrli:period> </xbrli:context> </ix:resources> </ix:header> </div> <div style="text-align:center"> <div style="width:8.5in;text-align:left;margin-left: auto;margin-right: auto"> <div style="line-height:1.0pt;margin-top:0pt;margin-bottom:0pt;border-bottom:1px solid #000000">&#160;</div> <div style="line-height:3.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1px solid #000000">&#160;</div> <p style="margin-top:4pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman;font-weight:bold;text-align:center">UNITED STATES</p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman;font-weight:bold;text-align:center">SECURITIES AND EXCHANGE COMMISSION</p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">Washington, D.C. 20549</p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p> <div style="text-align:center"> <div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div> <p style="margin-top:12pt; margin-bottom:0pt; font-size:18pt; font-family:Times New Roman;font-weight:bold;text-align:center">FORM <span style="white-space:nowrap"><ix:nonNumeric name="dei:DocumentType" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-232">8-K</ix:nonNumeric></span></p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p> <div style="text-align:center"> <div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div> <p style="margin-top:12pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">CURRENT REPORT</p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">Pursuant to Section 13 or 15(d) of the</p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">Securities Exchange Act of 1934</p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center"><ix:nonNumeric name="dei:DocumentPeriodEndDate" contextRef="duration_2025-05-27_to_2025-05-27" format="ixt:datemonthdayyearen" id="ixv-233">May 27, 2025</ix:nonNumeric></p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:12pt; font-family:Times New Roman;font-weight:bold;text-align:center">Date of Report (date of earliest event reported)</p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p> <div style="text-align:center"> <div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div> <p style="margin-top:12pt; margin-bottom:0pt; font-size:24pt; font-family:Times New Roman;font-weight:bold;text-align:center"><ix:nonNumeric name="dei:EntityRegistrantName" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-234">Salesforce, Inc.</ix:nonNumeric></p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center">(Exact name of registrant as specified in its charter)</p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p> <div style="text-align:center"> <div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table cellspacing="0" cellpadding="0" style="border-collapse:collapse; font-family:Times New Roman; font-size:8pt;width:100%;border-spacing:0;margin:0 auto">
+<tr>
+<td style="width:34%"/>
+<td style="vertical-align:bottom"/>
+<td style="width:32%"/>
+<td style="vertical-align:bottom;width:1%"/>
+<td style="width:32%"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;text-align:center"><span style="font-weight:bold"><ix:nonNumeric name="dei:EntityIncorporationStateCountryCode" contextRef="duration_2025-05-27_to_2025-05-27" format="ixt-sec:stateprovnameen" id="ixv-235">Delaware</ix:nonNumeric></span></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><span style="font-weight:bold"><span style="white-space:nowrap"><ix:nonNumeric name="dei:EntityFileNumber" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-236">001-32224</ix:nonNumeric></span></span></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><span style="font-weight:bold"><span style="white-space:nowrap"><ix:nonNumeric name="dei:EntityTaxIdentificationNumber" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-237">94-3320693</ix:nonNumeric></span></span></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<td style="vertical-align:top;text-align:center"> <p style="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">(State or other jurisdiction</p> <p style="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">of incorporation)</p></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"> <p style="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">(Commission</p> <p style="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">File Number)</p></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"> <p style="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">(IRS Employer</p> <p style="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">Identification No.)</p></td></tr></table> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center"><ix:nonNumeric name="dei:EntityAddressAddressLine1" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-238">Salesforce Tower</ix:nonNumeric></p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center"><ix:nonNumeric name="dei:EntityAddressAddressLine2" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-239">415 Mission Street</ix:nonNumeric>, <ix:nonNumeric name="dei:EntityAddressAddressLine3" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-240">3rd Fl</ix:nonNumeric></p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center"><ix:nonNumeric name="dei:EntityAddressCityOrTown" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-241">San Francisco</ix:nonNumeric>, <ix:nonNumeric name="dei:EntityAddressStateOrProvince" contextRef="duration_2025-05-27_to_2025-05-27" format="ixt-sec:stateprovnameen" id="ixv-242">California</ix:nonNumeric> <ix:nonNumeric name="dei:EntityAddressPostalZipCode" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-243">94105</ix:nonNumeric></p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">(Address of principal executive offices)</p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center">Registrant&#8217;s telephone number, including area code: <ix:nonNumeric name="dei:CityAreaCode" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-244">(415)</ix:nonNumeric> <ix:nonNumeric name="dei:LocalPhoneNumber" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-245">901-7000</ix:nonNumeric></p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center">N/A</p> <p style="margin-top:0pt; margin-bottom:0pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">(Former name or former address, if changed since last report)</p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p> <div style="text-align:center"> <div style="line-height:6.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1.00pt solid #000000;width:21%;text-align:center;margin-left: auto;margin-right: auto">&#160;</div></div> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Check the appropriate box below if the Form <span style="white-space:nowrap">8-K</span> filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions (see General Instruction A.2. below):</p> <p style="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table style="border-collapse:collapse; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%" cellpadding="0" cellspacing="0">
+<tr style="page-break-inside:avoid">
+<td style="width:4%">&#160;</td>
+<td style="width:5%;vertical-align:top;text-align:left"><ix:nonNumeric name="dei:WrittenCommunications" contextRef="duration_2025-05-27_to_2025-05-27" format="ixt-sec:boolballotbox" id="ixv-246">&#9744;</ix:nonNumeric></td>
+<td style="vertical-align:top;text-align:left"> <p style=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;text-align:left">Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425)</p></td></tr></table> <p style="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table style="border-collapse:collapse; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%" cellpadding="0" cellspacing="0">
+<tr style="page-break-inside:avoid">
+<td style="width:4%">&#160;</td>
+<td style="width:5%;vertical-align:top;text-align:left"><ix:nonNumeric name="dei:SolicitingMaterial" contextRef="duration_2025-05-27_to_2025-05-27" format="ixt-sec:boolballotbox" id="ixv-247">&#9744;</ix:nonNumeric></td>
+<td style="vertical-align:top;text-align:left"> <p style=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;text-align:left">Soliciting material pursuant to Rule <span style="white-space:nowrap">14a-12</span> under the Exchange Act (17 CFR <span style="white-space:nowrap">240.14a-12)</span></p></td></tr></table> <p style="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table style="border-collapse:collapse; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%" cellpadding="0" cellspacing="0">
+<tr style="page-break-inside:avoid">
+<td style="width:4%">&#160;</td>
+<td style="width:5%;vertical-align:top;text-align:left"><ix:nonNumeric name="dei:PreCommencementTenderOffer" contextRef="duration_2025-05-27_to_2025-05-27" format="ixt-sec:boolballotbox" id="ixv-248">&#9744;</ix:nonNumeric></td>
+<td style="vertical-align:top;text-align:left"> <p style=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;text-align:left"><span style="white-space:nowrap">Pre-commencement</span> communications pursuant to Rule <span style="white-space:nowrap">14d-2(b)</span> under the Exchange Act (17 CFR <span style="white-space:nowrap">240.14d-2(b))</span></p></td></tr></table> <p style="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table style="border-collapse:collapse; font-family:Times New Roman; font-size:10pt;border-spacing:0;width:100%" cellpadding="0" cellspacing="0">
+<tr style="page-break-inside:avoid">
+<td style="width:4%">&#160;</td>
+<td style="width:5%;vertical-align:top;text-align:left"><ix:nonNumeric name="dei:PreCommencementIssuerTenderOffer" contextRef="duration_2025-05-27_to_2025-05-27" format="ixt-sec:boolballotbox" id="ixv-249">&#9744;</ix:nonNumeric></td>
+<td style="vertical-align:top;text-align:left"> <p style=" margin-top:0pt ; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;text-align:left"><span style="white-space:nowrap">Pre-commencement</span> communications pursuant to Rule <span style="white-space:nowrap">13e-4(c)</span> under the Exchange Act (17 CFR <span style="white-space:nowrap">240.13e-4(c))</span></p></td></tr></table> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Securities registered pursuant to Section 12(b) of the Exchange Act:</p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table cellspacing="0" cellpadding="0" style="border-collapse:collapse; font-family:Times New Roman; font-size:8pt;width:100%;border-spacing:0;margin:0 auto">
+<tr>
+<td style="width:34%"/>
+<td style="vertical-align:bottom"/>
+<td style="width:32%"/>
+<td style="vertical-align:bottom;width:1%"/>
+<td style="width:32%"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<td style="border-bottom:1.00pt solid #000000;vertical-align:bottom;white-space:nowrap;text-align:center"> <p style="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">Title of each class</p></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="border-bottom:1.00pt solid #000000;vertical-align:bottom;text-align:center"> <p style="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">Trading<br/>Symbol(s)</p></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="border-bottom:1.00pt solid #000000;vertical-align:bottom;text-align:center"> <p style="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">Name of each exchange<br/>on which registered</p></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:Security12bTitle" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-250">Common Stock, par value $0.001 per share</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:TradingSymbol" contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-251">CRM</ix:nonNumeric></td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:top;text-align:center"><ix:nonNumeric name="dei:SecurityExchangeName" contextRef="duration_2025-05-27_to_2025-05-27" format="ixt-sec:exchnameen" id="ixv-252">New York Stock Exchange</ix:nonNumeric></td></tr></table> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (&#167;230.405 of this chapter) or Rule <span style="white-space:nowrap">12b-2</span> of the Securities Exchange Act of 1934 <span style="white-space:nowrap">(&#167;240.12b-2</span> of this chapter).</p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Emerging growth company <ix:nonNumeric name="dei:EntityEmergingGrowthCompany" contextRef="duration_2025-05-27_to_2025-05-27" format="ixt-sec:boolballotbox" id="ixv-253">&#9744;</ix:nonNumeric></p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section&#160;13(a) of the Exchange Act. &#9744;</p> <p style="font-size:10pt;margin-top:0pt;margin-bottom:0pt">&#160;</p> <div style="line-height:1.0pt;margin-top:0pt;margin-bottom:0pt;border-bottom:1px solid #000000">&#160;</div> <div style="line-height:3.0pt;margin-top:0pt;margin-bottom:2pt;border-bottom:1px solid #000000">&#160;</div></div></div>
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always"> </p>
+<hr style="color:#999999;height:3px;width:100%;clear:both"/>
+
+<div style="text-align:center"><div style="width:8.5in;text-align:left;margin-left: auto;margin-right: auto">
+ <p style="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold">Item&#8201;7.01 Regulation FD Disclosure. </p> <p style="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">On May&#160;27, 2025, Salesforce, Inc. (the &#8220;Company&#8221; or &#8220;Salesforce&#8221;) and Informatica Inc. (&#8220;Informatica&#8221;) issued a joint press release announcing a definitive agreement pursuant to which the Company will acquire Informatica, on the terms and subject to the conditions set forth therein. The press release is attached hereto as Exhibit 99.1 and incorporated by reference herein. </p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">The information in this Item 7.01, including the exhibit referenced herein and attached hereto, shall not be deemed &#8220;filed&#8221; for purposes of Section&#160;18 of the Securities Exchange Act of 1934 (the &#8220;Exchange Act&#8221;), nor shall it be deemed incorporated by reference in any Company filing under the Securities Act of 1933 or the Exchange Act, except as shall be expressly set forth by specific reference in such filing. </p> <p style="margin-top:18pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold">Item&#8201;9.01 Financial Statements and Exhibits. </p> <p style="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">(d) Exhibits </p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p>
+<table cellspacing="0" cellpadding="0" style="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;width:100%;border-spacing:0;margin:0 auto">
+
+
+<tr>
+
+<td/>
+
+<td style="vertical-align:bottom;width:5%"/>
+<td style="width:92%"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:8pt">
+<td style="vertical-align:bottom;white-space:nowrap;text-align:center"> <p style=" margin-top:0pt ; margin-bottom:0pt; border-bottom:1.00pt solid #000000; display:inline-block; font-size:8pt; font-family:Times New Roman;font-weight:bold;text-align:center">Exhibit<br/>Number</p></td>
+<td style="vertical-align:bottom">&#160;&#160;</td>
+<td style="border-bottom:1.00pt solid #000000;vertical-align:bottom;white-space:nowrap"> <p style="margin-top:0pt; margin-bottom:1pt; font-size:8pt; font-family:Times New Roman;font-weight:bold">Description</p></td></tr>
+
+
+<tr style="font-size:1pt">
+<td style="height:6pt"/>
+<td style="height:6pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;white-space:nowrap">99.1</td>
+<td style="vertical-align:bottom">&#160;&#160;</td>
+<td style="vertical-align:top"><a href="d866821dex991.htm">Press Release, dated May&#160;27, 2025, jointly issued by Salesforce, Inc. and Informatica Inc. </a></td></tr>
+<tr style="font-size:1pt">
+<td style="height:6pt"/>
+<td style="height:6pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top;white-space:nowrap">104</td>
+<td style="vertical-align:bottom">&#160;&#160;</td>
+<td style="vertical-align:top">Cover Page Interactive Data File&#8212;the cover page XBRL tags are embedded within the Inline XBRL document</td></tr>
+</table> <p style="font-size:18pt; margin-top:0pt; margin-bottom:0pt">&#160;</p>
+</div></div>
+
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always"> </p>
+<hr style="color:#999999;height:3px;width:100%;clear:both"/>
+
+<div style="text-align:center"><div style="width:8.5in;text-align:left;margin-left: auto;margin-right: auto">
+ <p style="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman;font-weight:bold;text-align:center">SIGNATURE </p> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. </p> <p style="font-size:12pt;margin-top:0pt;margin-bottom:0pt">&#160;</p><div>
+<table cellspacing="0" cellpadding="0" style="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt;width:40%;border-spacing:0;margin-left:auto">
+
+
+<tr>
+
+<td style="width:7%"/>
+
+<td style="vertical-align:bottom;width:1%"/>
+<td style="width:92%"/></tr>
+
+
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top" colspan="3"><span style="font-weight:bold">Salesforce, Inc.</span></td></tr>
+<tr style="font-size:1pt">
+<td style="height:12pt"/>
+<td style="height:12pt" colspan="2"/></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:top">By:</td>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:bottom"> <p style="margin-top:0pt; margin-bottom:1pt; border-bottom:1px solid #000000; font-size:10pt; font-family:Times New Roman">/s/ Sabastian Niles</p></td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:bottom"/>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:bottom">Sabastian Niles</td></tr>
+<tr style="page-break-inside:avoid ; font-family:Times New Roman; font-size:10pt">
+<td style="vertical-align:bottom"/>
+<td style="vertical-align:bottom">&#160;</td>
+<td style="vertical-align:bottom">President and Chief Legal Officer</td></tr>
+</table></div> <p style="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Dated: May&#160;27, 2025 </p>
+</div></div>
+
+</body></html>
+</XBRL>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-99.1
+<SEQUENCE>2
+<FILENAME>d866821dex991.htm
+<DESCRIPTION>EX-99.1
+<TEXT>
+<HTML><HEAD>
+<TITLE>EX-99.1</TITLE>
+</HEAD>
+ <BODY BGCOLOR="WHITE" STYLE="line-height:Normal">
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="right"><B>Exhibit 99.1 </B></P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center"><B>Salesforce Signs Definitive Agreement to Acquire Informatica </B></P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>SAN FRANCISCO/REDWOOD CITY, CA &#151; May</B><B></B><B>&nbsp;27, 2025</B> <B>&#151; </B>Salesforce (NYSE: CRM), the world&#146;s #1 AI CRM, and Informatica
+(NYSE: INFA), a leader in enterprise <FONT STYLE="white-space:nowrap">AI-powered</FONT> cloud data management, have entered into an agreement for Salesforce to acquire Informatica for approximately $8&nbsp;billion in equity value, net of
+Salesforce&#146;s current investment in Informatica. Under the terms of the agreement, holders of Informatica&#146;s Class&nbsp;A and <FONT STYLE="white-space:nowrap">Class&nbsp;B-1</FONT> common stock will receive $25 in cash per share. </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">The planned acquisition will enhance Salesforce&#146;s trusted data foundation critical for deploying powerful and responsible agentic AI. The combination of
+Informatica&#146;s rich data catalog, data integration, governance, quality and privacy, metadata management, and Master Data Management (MDM) services with the Salesforce platform will establish a unified architecture for agentic AI &#151; enabling
+AI agents to operate safely, responsibly, and at scale across the modern enterprise. </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Effective, enterprise-grade AI requires more than just data &#151;
+it demands data transparency, deep contextual understanding, and rigorous governance: </P> <P STYLE="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="5%">&nbsp;</TD>
+<TD WIDTH="3%" VALIGN="top" ALIGN="left">&#149;</TD>
+<TD WIDTH="1%" VALIGN="top">&nbsp;</TD>
+<TD ALIGN="left" VALIGN="top"> <P ALIGN="left" STYLE=" margin-top:0pt ; margin-bottom:0pt; font-family:Times New Roman; font-size:10pt"><B>Data Transparency:</B> Informatica&#146;s advanced integration, catalog, and lineage tools show where data
+comes from, how it has changed, and how it is used &#151; crucial for auditability and regulatory compliance. </P></TD></TR></TABLE> <P STYLE="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="5%">&nbsp;</TD>
+<TD WIDTH="3%" VALIGN="top" ALIGN="left">&#149;</TD>
+<TD WIDTH="1%" VALIGN="top">&nbsp;</TD>
+<TD ALIGN="left" VALIGN="top"> <P ALIGN="left" STYLE=" margin-top:0pt ; margin-bottom:0pt; font-family:Times New Roman; font-size:10pt"><B>Data Understanding:</B> Informatica&#146;s rich metadata, combined with Salesforce&#146;s unified data model,
+will empower AI agents to interpret, connect, and act on enterprise data with meaningful context. </P></TD></TR></TABLE> <P STYLE="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="5%">&nbsp;</TD>
+<TD WIDTH="3%" VALIGN="top" ALIGN="left">&#149;</TD>
+<TD WIDTH="1%" VALIGN="top">&nbsp;</TD>
+<TD ALIGN="left" VALIGN="top"> <P ALIGN="left" STYLE=" margin-top:0pt ; margin-bottom:0pt; font-family:Times New Roman; font-size:10pt"><B>Data Governance:</B> <FONT STYLE="white-space:nowrap">Built-in</FONT> MDM, data quality controls, and policy
+management ensure that all data driving AI is standardized, accurate, consistent, and secure. </P></TD></TR></TABLE> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">&#147;Together, Salesforce and
+Informatica will create the most complete, agent-ready data platform in the industry,&#148; said Marc Benioff, Chair and CEO of Salesforce. &#147;By uniting the power of Data Cloud, MuleSoft, and Tableau with Informatica&#146;s industry-leading,
+advanced data management capabilities, we will enable autonomous agents to deliver smarter, safer, and more scalable outcomes for every company, and significantly strengthen our position in the $150 billion-plus enterprise data market.&#148; </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">&#147;Joining forces with Salesforce represents a significant leap forward in our journey to bring data and AI to life by empowering businesses with the
+transformative power of their most critical asset &#151; their data,&#148; said Amit Walia, CEO of Informatica. &#147;We have a shared vision for how we can help organizations harness the full value of their data in the AI era.&#148; </P>
+<P STYLE="margin-top:18pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>Unlocking the Full Value of Enterprise Data Across Salesforce </B></P>
+<P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Bringing together Informatica&#146;s cloud-native capabilities &#151; including its extensive data catalog, data integration, governance, quality and privacy,
+metadata management, and MDM &#151; with the Salesforce platform will unlock new capabilities for Salesforce&#146;s enterprise data stack, delivering a complete solution to the challenges of AI at scale, by: </P>
+<P STYLE="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="5%">&nbsp;</TD>
+<TD WIDTH="3%" VALIGN="top" ALIGN="left">&#149;</TD>
+<TD WIDTH="1%" VALIGN="top">&nbsp;</TD>
+<TD ALIGN="left" VALIGN="top"> <P ALIGN="left" STYLE=" margin-top:0pt ; margin-bottom:0pt; font-family:Times New Roman; font-size:10pt"><B>Achieving Data Clarity with Data Cloud:</B> Informatica will strengthen Data Cloud&#146;s leadership as a
+Customer Data Platform (CDP), ensuring data from across the organization is not just unified but clear, trusted, and actionable. </P></TD></TR></TABLE>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">1 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always"> </p>
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+<Center><DIV STYLE="width:8.5in" align="left">
+
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="5%">&nbsp;</TD>
+<TD WIDTH="3%" VALIGN="top" ALIGN="left">&#149;</TD>
+<TD WIDTH="1%" VALIGN="top">&nbsp;</TD>
+<TD ALIGN="left" VALIGN="top"> <P ALIGN="left" STYLE=" margin-top:0pt ; margin-bottom:0pt; font-family:Times New Roman; font-size:10pt"><B>Elevating Agentforce:</B> Combined, Informatica and Salesforce will provide a critical foundation for
+autonomous AI agents to interpret and act on complex enterprise data, building a true system of intelligence on a trusted system of understanding. </P></TD></TR></TABLE> <P STYLE="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="5%">&nbsp;</TD>
+<TD WIDTH="3%" VALIGN="top" ALIGN="left">&#149;</TD>
+<TD WIDTH="1%" VALIGN="top">&nbsp;</TD>
+<TD ALIGN="left" VALIGN="top"> <P ALIGN="left" STYLE=" margin-top:0pt ; margin-bottom:0pt; font-family:Times New Roman; font-size:10pt"><B>Augmenting the Customer 360:</B> Salesforce CRM applications will be enhanced, giving teams the confidence to
+deliver more personalized and effective customer experiences, backed by trusted data. </P></TD></TR></TABLE> <P STYLE="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="5%">&nbsp;</TD>
+<TD WIDTH="3%" VALIGN="top" ALIGN="left">&#149;</TD>
+<TD WIDTH="1%" VALIGN="top">&nbsp;</TD>
+<TD ALIGN="left" VALIGN="top"> <P ALIGN="left" STYLE=" margin-top:0pt ; margin-bottom:0pt; font-family:Times New Roman; font-size:10pt"><B>Governed Understanding for MuleSoft:</B> Informatica&#146;s advanced data quality, integration, cataloging,
+and governance will ensure data flowing through MuleSoft APIs is not just connected but also enriched, standardized, and trustworthy &#151; a reliable stream ready to fuel <FONT STYLE="white-space:nowrap">AI-powered</FONT> decisions and actions
+across the enterprise. </P></TD></TR></TABLE> <P STYLE="font-size:6pt;margin-top:0pt;margin-bottom:0pt">&nbsp;</P>
+<TABLE STYLE="BORDER-COLLAPSE:COLLAPSE; font-family:Times New Roman; font-size:10pt" BORDER="0" CELLPADDING="0" CELLSPACING="0" WIDTH="100%">
+<TR style = "page-break-inside:avoid">
+<TD WIDTH="5%">&nbsp;</TD>
+<TD WIDTH="3%" VALIGN="top" ALIGN="left">&#149;</TD>
+<TD WIDTH="1%" VALIGN="top">&nbsp;</TD>
+<TD ALIGN="left" VALIGN="top"> <P ALIGN="left" STYLE=" margin-top:0pt ; margin-bottom:0pt; font-family:Times New Roman; font-size:10pt"><B>Context-Rich Insights for Tableau:</B> Tableau users will benefit from richer, context-driven insights thanks
+to a more accessible and better-understood data landscape. </P></TD></TR></TABLE> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Delivering this level of value requires more than a partnership &#151; it
+demands deep, native integration of Informatica technology within the Salesforce platform. </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">&#147;Truly autonomous, trustworthy AI agents need the most
+comprehensive understanding of their data. The combination of Informatica&#146;s advanced catalog and metadata capabilities with our Agentforce platform delivers exactly this,&#148; said Steve Fisher, President and Chief Technology Officer,
+Salesforce. &#147;Imagine an AI agent that goes beyond simply seeing data points to understanding their full context &#151; origin, transformation, quality, and governance. This clarity, from a unified Salesforce and Informatica solution, will allow
+all types of businesses to automate more complex processes and make more reliable <FONT STYLE="white-space:nowrap">AI-driven</FONT> decisions.&#148; </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Upon
+close, Salesforce plans to rapidly integrate Informatica&#146;s technology stack &#151; including data integration, quality, governance, and unified metadata for Agentforce, and a single data pipeline with MDM on Data Cloud &#151; seamlessly
+embedding this &#147;system of understanding&#148; into the Salesforce ecosystem. </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Salesforce will also support Informatica&#146;s continued strategy of
+building <FONT STYLE="white-space:nowrap"><FONT STYLE="white-space:nowrap">best-in-class,</FONT></FONT> <FONT STYLE="white-space:nowrap">AI-powered</FONT> data management products &#151; delivering a complete, <FONT STYLE="white-space:nowrap"><FONT
+STYLE="white-space:nowrap">end-to-end</FONT></FONT> platform with industry-leading, integrated solutions to connect, manage, and unify data across any cloud, hybrid, or multi-cloud environment. </P>
+<P STYLE="margin-top:18pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>Investing in the Future of <FONT STYLE="white-space:nowrap">AI-Powered</FONT> Customer Success </B> </P>
+<P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">The proposed acquisition &#151; pursued with strategic clarity and financial discipline, and aligned to Salesforce&#146;s responsible M&amp;A framework &#151;
+and the rapid integration of Informatica&#146;s premier data management capabilities with Data Cloud is a timely opportunity to further Salesforce&#146;s leadership in the AI revolution. </P>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">2 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always"> </p>
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">&#147;Our acquisition strategy is methodical, patient, and decisive &#151; targeting transformative assets
+like Informatica when the calculus aligns to maximize customer success,&#148; said Robin Washington, President &amp; Chief Operating and Financial Officer, Salesforce. &#147;This proposed acquisition will be a key enabler for Salesforce&#146;s next
+phase of <FONT STYLE="white-space:nowrap">AI-driven</FONT> growth &#151; and we will move quickly to integrate their capabilities and unlock synergies on a fast timeline, particularly in areas like Public Sector, Life Sciences, Healthcare, and
+Financial Services. We&#146;re laser-focused on accelerated execution to increase our market differentiation and deliver sustained benefits for all Salesforce stakeholders.&#148; </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">&#147;Permira and CPP Investments partnership with Informatica is clear proof of the benefits of a long-term investing mindset and focus on transformational
+growth at scale,&#148; said Bruce Chizen, Informatica Chairman. &#147;This exceptional outcome with Salesforce is testament to that philosophy.&#148; </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Salesforce plans to invest in Informatica&#146;s ecosystem of data and infrastructure partners and apply the full power of Salesforce&#146;s marketing and
+distribution teams to accelerate the growth of Informatica&#146;s cloud business. </P> <P STYLE="margin-top:18pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>Transaction Details </B></P>
+<P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Under the terms of the agreement, Salesforce will acquire all outstanding shares of common stock of Informatica that it does not already own. The transaction
+has been approved by the boards of directors of both Salesforce and Informatica and is expected to close early in Salesforce&#146;s fiscal year 2027, subject to the receipt of required regulatory clearances and satisfaction of other customary
+closing conditions. Stockholders holding in aggregate approximately 63% of the voting power of Informatica Class&nbsp;A and <FONT STYLE="white-space:nowrap">Class&nbsp;B-1</FONT> common stock have delivered a written consent approving the
+transaction. No further action by other Informatica stockholders is required to approve the transaction. The transaction will be funded through a combination of cash on Salesforce&#146;s balance sheet and new debt. </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Salesforce expects to achieve accretion on a <FONT STYLE="white-space:nowrap">non-GAAP</FONT> operating margin,
+<FONT STYLE="white-space:nowrap">non-GAAP</FONT> earnings per share, and free cash flow basis starting in the second year following the expected closing of the transaction and continuing thereafter, driven by substantial cost synergies and revenue
+uplift with a new comprehensive data portfolio. The transaction is not expected to disrupt Salesforce&#146;s capital return program. </P> <P STYLE="margin-top:18pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>Salesforce First
+Quarter Fiscal 2026 Results Conference Call </B></P> <P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Salesforce will release its first quarter fiscal 2026 results on Wednesday, May&nbsp;28, 2025, after
+market close. A conference call will be held at 2:00 p.m. (PT) / 5:00 p.m. (ET) on Wednesday, May&nbsp;28, 2025, to discuss the company&#146;s financial results as well as the proposed transaction. </P>
+<P STYLE="margin-top:18pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>About Salesforce </B></P> <P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Salesforce helps organizations of any
+size reimagine their business with AI. Agentforce &#151; the first digital labor solution for enterprises &#151; seamlessly integrates with Customer 360 applications, Data Cloud, and AI to create a limitless workforce, bringing humans and agents
+together to deliver customer success on a single, trusted platform. Visit www.salesforce.com for more information. </P>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">3 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always"> </p>
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>About Informatica </B></P>
+<P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Informatica (NYSE: INFA), a leader in <FONT STYLE="white-space:nowrap">AI-powered</FONT> enterprise cloud data management, helps businesses unlock the full
+value of their data and AI. As data grows in complexity and volume, Informatica&#146;s Intelligent Data Management Cloud<SUP STYLE="font-size:75%; vertical-align:top">&#153;</SUP> (IDMC) delivers a complete, <FONT STYLE="white-space:nowrap"><FONT
+STYLE="white-space:nowrap">end-to-end</FONT></FONT> platform with a suite of industry-leading, integrated solutions to connect, manage and unify data across any cloud, hybrid or multi-cloud environment. Powered by CLAIRE<SUP
+STYLE="font-size:75%; vertical-align:top">&reg;</SUP> AI, Informatica&#146;s platform integrates natively with all major cloud providers, data warehouses and analytics tools &#151; giving organizations the freedom of choice, avoiding vendor <FONT
+STYLE="white-space:nowrap">lock-in</FONT> and delivering better ROI by enabling them to access governed data, simplify operations and scale with confidence. </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Trusted by 5,000+ customers in nearly 100 countries &#151; including over 80 of the Fortune 100 &#151; Informatica is the backbone of platform-agnostic, cloud
+data-driven transformation. </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Permira and CPP Investments have provided unwavering support throughout the company&#146;s transformative cloud and AI
+journey. </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Informatica. Where data and AI come to life.<SUP STYLE="font-size:75%; vertical-align:top">&#153;</SUP> </P>
+<P STYLE="margin-top:18pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>Advisors </B></P> <P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">J.P. Morgan Securities LLC is serving as
+financial advisor to Salesforce, and Wachtell, Lipton, Rosen&nbsp;&amp; Katz and Morrison&nbsp;&amp; Foerster LLP are serving as legal counsel to Salesforce. </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Goldman Sachs&nbsp;&amp; Co. LLC is serving as exclusive financial advisor to Informatica, and Latham&nbsp;&amp; Watkins LLP and Fenwick&nbsp;&amp; West LLP
+are serving as legal counsel to Informatica. </P> <P STYLE="margin-top:18pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>Forward Looking Statements </B></P>
+<P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">This press release contains &#147;forward-looking statements&#148; within the meaning of Section&nbsp;27A of the Securities Act of 1933, as amended,
+Section&nbsp;21E of the Securities Exchange Act of 1934, as amended, and as defined in the Private Securities Litigation Reform Act of 1995, including, but not limited to, statements related to the proposed acquisition of Informatica by Salesforce.
+Words such as &#147;expects,&#148; &#147;anticipates,&#148; &#147;aims,&#148; &#147;projects,&#148; &#147;intends,&#148; &#147;plans,&#148; &#147;believes,&#148; &#147;estimates,&#148; &#147;seeks,&#148; &#147;assumes,&#148; &#147;may,&#148;
+&#147;should,&#148; &#147;could,&#148; &#147;would,&#148; &#147;foresees,&#148; &#147;forecasts,&#148; &#147;predicts,&#148; &#147;targets,&#148; &#147;will&#148;, &#147;commitments,&#148; variations of such words and similar expressions are
+intended to identify such forward-looking statements. These forward-looking statements are based upon Salesforce&#146;s and Informatica&#146;s current plans, assumptions, beliefs, and expectations. Forward-looking statements are subject to the
+occurrence of many events outside of Salesforce&#146;s and Informatica&#146;s control. Actual results and the timing of events may differ materially from those contemplated by such forward-looking statements due to numerous factors that involve
+substantial known and unknown risks and uncertainties. </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">These risks and uncertainties include, among other things, statements regarding the expected
+benefits to Salesforce, Informatica and their respective customers from completing the transaction, plans for future investment and capital allocation, the expected financial performance of Salesforce following the expected completion of the
+transaction, and the expected completion of the transaction. Statements regarding future events are based on the parties&#146; current expectations, estimates and projections and are necessarily subject to associated risks related to, among other
+things, (i)&nbsp;the completion of the proposed transaction on the anticipated terms and timing, or at all, including the parties&#146; ability to obtain regulatory </P>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">4 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always"> </p>
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">
+approvals and satisfy other conditions to the completion of the transaction, (ii)&nbsp;the effect of the announcement or pendency of the proposed transaction on Informatica&#146;s business,
+operating results, ability to retain and hire key personnel, and relationships with customers, suppliers, competitors and others, (iii)&nbsp;risks that the proposed transaction may disrupt Informatica&#146;s current plans and business operations or
+divert management&#146;s attention from ongoing business operations, (iv)&nbsp;the occurrence of any event, change or other circumstances that could give rise to the termination of the merger agreement, (v)&nbsp;the risk that the merger agreement
+may be terminated in circumstances requiring Salesforce or Informatica to pay a termination fee, (vi)&nbsp;the risk and outcome of any legal or regulatory proceedings related to the transaction, (vii)&nbsp;the potential effects on the accounting of
+the proposed transaction, (viii)&nbsp;legislative, regulatory and economic developments, (ix)&nbsp;general economic conditions, (x)&nbsp;restrictions during the pendency of the proposed transaction that may impact Informatica&#146;s ability to
+pursue certain business opportunities or strategic transactions, (xi)&nbsp;the retention of key personnel, (xii)&nbsp;the ability of Salesforce to successfully integrate Informatica&#146;s market opportunities, technology, personnel and operations
+and to achieve expected benefits, including the possibility that the expected benefits from the transaction will not be realized or will not be realized within the expected time period, (xiii)&nbsp;the possibility that competing offers may be made,
+(xiv)&nbsp;negative effects of the announcement or the consummation of the proposed acquisition on the market price of Salesforce&#146;s common stock and/or operating results, (xv)&nbsp;the risk that Informatica&#146;s stock price may decline if the
+proposed acquisition is not consummated, (xvi)&nbsp;significant transaction costs and expenses, (xvii) risks related to the financing of the transaction, and (xviii) unknown liabilities. </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">For additional information about other factors that could cause actual results to differ materially from those described in the forward-looking statements,
+please refer to Salesforce&#146;s and Informatica&#146;s respective periodic reports and other filings with the Securities and Exchange Commission, including the risk factors identified in Salesforce&#146;s and Informatica&#146;s most recent Annual
+Reports on Form <FONT STYLE="white-space:nowrap">10-K</FONT> and Quarterly Reports on Form <FONT STYLE="white-space:nowrap">10-Q,</FONT> available at www.sec.gov. The forward-looking statements included in this communication are made only as of the
+date hereof. Forward-looking statements should be considered in light of these risks and uncertainties. Investors and others are cautioned not to place undue reliance on forward-looking statements. Neither Salesforce nor Informatica undertakes any
+obligation to update any forward-looking statements to reflect subsequent events or circumstances, except as required by law. </P> <P STYLE="margin-top:18pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B>Additional Information
+and Where to Find It </B></P> <P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">This press release is being made in respect of the proposed acquisition of Informatica by Salesforce. In connection with the
+proposed transaction, Informatica will file with the Securities and Exchange Commission (&#147;SEC&#148;) and furnish to Informatica&#146;s stockholders an information statement on Schedule 14C and other relevant documents. Investors will be able to
+obtain free of charge the information statement and other documents filed by Informatica with the SEC at the SEC&#146;s website at www.sec.gov or from Informatica&#146;s website at investors.informatica.com. </P>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">5 </P>
+
+</DIV></Center>
+
+
+<p style="margin-top:1em; margin-bottom:0em; page-break-before:always"> </p>
+<HR SIZE="3" style="COLOR:#999999" WIDTH="100%" ALIGN="CENTER">
+
+<Center><DIV STYLE="width:8.5in" align="left">
+ <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><B><FONT STYLE="white-space:nowrap">Non-GAAP</FONT> Financial Measures </B></P>
+<P STYLE="margin-top:6pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">This press release includes information about <FONT STYLE="white-space:nowrap">non-GAAP</FONT> operating margin,
+<FONT STYLE="white-space:nowrap">non-GAAP</FONT> earnings per share (&#147;EPS&#148;) and free cash flow (collectively the <FONT STYLE="white-space:nowrap">&#147;non-GAAP</FONT> financial measures&#148;). The primary purpose of using <FONT
+STYLE="white-space:nowrap">non-GAAP</FONT> financial measures is to provide supplemental information that may prove useful to investors who wish to consider the impact of certain <FONT STYLE="white-space:nowrap">non-cash</FONT> or <FONT
+STYLE="white-space:nowrap">non-recurring</FONT> items on the company&#146;s operating performance and to enable investors to evaluate the company&#146;s results in the same way management does. <FONT STYLE="white-space:nowrap">Non-GAAP</FONT>
+operating margin and <FONT STYLE="white-space:nowrap">non-GAAP</FONT> EPS estimates exclude the impact of the following <FONT STYLE="white-space:nowrap">non-cash</FONT> items: stock-based compensation, amortization of acquisition-related
+intangibles, charges related to the company&#146;s restructuring activities and income tax adjustments. The company defines the <FONT STYLE="white-space:nowrap">non-GAAP</FONT> measure free cash flow as GAAP net cash provided by operating
+activities, less capital expenditures. The method used to produce <FONT STYLE="white-space:nowrap">non-GAAP</FONT> financial measures is not computed according to U.S. generally accepted accounting principles and may differ from the methods used by
+other companies. <FONT STYLE="white-space:nowrap">Non-GAAP</FONT> financial measures are not meant to be considered in isolation or as a substitute for comparable GAAP measures and should be read only in conjunction with the company&#146;s
+consolidated financial statements prepared in accordance with GAAP. </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Mike Spencer </P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Salesforce </P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Investor Relations </P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><FONT STYLE="white-space:nowrap"><FONT STYLE="white-space:nowrap">415-536-6250</FONT></FONT> </P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">investor@salesforce.com </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Carolyn Guss </P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Salesforce </P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Public Relations </P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><FONT STYLE="white-space:nowrap"><FONT STYLE="white-space:nowrap">415-536-4966</FONT></FONT> </P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman"><U>pr@salesforce.com</U> </P> <P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Investor Relations: </P>
+<P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Victoria Hyde-Dunn </P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">vhydedunn@informatica.com </P>
+<P STYLE="margin-top:12pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">Public Relations: </P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman">prteam@informatica.com </P>
+ <p STYLE="margin-top:0pt;margin-bottom:0pt ; font-size:8pt">&nbsp;</P> <P STYLE="margin-top:0pt; margin-bottom:0pt; font-size:10pt; font-family:Times New Roman" ALIGN="center">6 </P>
+
+</DIV></Center>
+
+</BODY></HTML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-101.SCH
+<SEQUENCE>3
+<FILENAME>crm-20250527.xsd
+<DESCRIPTION>XBRL TAXONOMY EXTENSION SCHEMA
+<TEXT>
+<XBRL>
+<?xml version="1.0" encoding="us-ascii"?>
+<!-- DFIN - https://www.dfinsolutions.com/ -->
+<!-- CTU Version: Release master Build:20241122.1 -->
+<!-- Creation date: 5/27/2025 3:42:37 PM Eastern Time -->
+<!-- Copyright (c) 2025 Donnelley Financial Solutions, Inc. All Rights Reserved. -->
+<xsd:schema
+  xmlns:nonnum="http://www.xbrl.org/dtr/type/non-numeric"
+  xmlns:num="http://www.xbrl.org/dtr/type/numeric"
+  xmlns:us-types="http://fasb.org/us-types/2024"
+  xmlns:crm="http://www.salesforce.com/20250527"
+  xmlns:dei="http://xbrl.sec.gov/dei/2024"
+  xmlns:xbrli="http://www.xbrl.org/2003/instance"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:xbrldt="http://xbrl.org/2005/xbrldt"
+  attributeFormDefault="unqualified"
+  elementFormDefault="qualified"
+  targetNamespace="http://www.salesforce.com/20250527"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <xsd:import schemaLocation="http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd" namespace="http://www.xbrl.org/2003/instance" />
+    <xsd:import schemaLocation="http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd" namespace="http://www.xbrl.org/2003/linkbase" />
+    <xsd:import schemaLocation="https://xbrl.sec.gov/dei/2024/dei-2024.xsd" namespace="http://xbrl.sec.gov/dei/2024" />
+    <xsd:import schemaLocation="http://www.xbrl.org/dtr/type/numeric-2009-12-16.xsd" namespace="http://www.xbrl.org/dtr/type/numeric" />
+    <xsd:import schemaLocation="http://www.xbrl.org/dtr/type/nonNumeric-2009-12-16.xsd" namespace="http://www.xbrl.org/dtr/type/non-numeric" />
+    <xsd:import schemaLocation="https://xbrl.sec.gov/naics/2024/naics-2024.xsd" namespace="http://xbrl.sec.gov/naics/2024" />
+    <xsd:import schemaLocation="http://www.xbrl.org/2005/xbrldt-2005.xsd" namespace="http://xbrl.org/2005/xbrldt" />
+  <xsd:annotation>
+    <xsd:appinfo>
+      <link:linkbaseRef xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="crm-20250527_lab.xml" xlink:role="http://www.xbrl.org/2003/role/labelLinkbaseRef" xlink:title="Label Links, all" xlink:type="simple" />
+      <link:linkbaseRef xlink:arcrole="http://www.w3.org/1999/xlink/properties/linkbase" xlink:href="crm-20250527_pre.xml" xlink:role="http://www.xbrl.org/2003/role/presentationLinkbaseRef" xlink:title="Presentation Links, all" xlink:type="simple" />
+      <link:roleType roleURI="http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation" id="Role_DocumentDocumentAndEntityInformation">
+        <link:definition>100000 - Document - Document and Entity Information</link:definition>
+        <link:usedOn>link:calculationLink</link:usedOn>
+        <link:usedOn>link:presentationLink</link:usedOn>
+        <link:usedOn>link:definitionLink</link:usedOn>
+      </link:roleType>
+    </xsd:appinfo>
+  </xsd:annotation>
+</xsd:schema>
+</XBRL>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-101.LAB
+<SEQUENCE>4
+<FILENAME>crm-20250527_lab.xml
+<DESCRIPTION>XBRL TAXONOMY EXTENSION LABEL LINKBASE
+<TEXT>
+<XBRL>
+<?xml version="1.0" encoding="us-ascii" standalone="yes"?>
+<!-- DFIN - https://www.dfinsolutions.com/ -->
+<!-- CTU Version: Release master Build:20241122.1 -->
+<!-- Creation date: 5/27/2025 3:42:37 PM Eastern Time -->
+<!-- Copyright (c) 2025 Donnelley Financial Solutions, Inc. All Rights Reserved. -->
+<link:linkbase
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+  <link:labelLink xlink:role="http://www.xbrl.org/2003/role/link" xlink:type="extended">
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_CoverAbstract" xlink:type="locator" xlink:label="dei_CoverAbstract" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_CoverAbstract" xlink:to="dei_CoverAbstract_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_CoverAbstract_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Cover [Abstract]</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_CoverAbstract_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Cover [Abstract]</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_AmendmentFlag" xlink:type="locator" xlink:label="dei_AmendmentFlag" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_AmendmentFlag" xlink:to="dei_AmendmentFlag_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_AmendmentFlag_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Amendment Flag</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_AmendmentFlag_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Amendment Flag</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityCentralIndexKey" xlink:type="locator" xlink:label="dei_EntityCentralIndexKey" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityCentralIndexKey" xlink:to="dei_EntityCentralIndexKey_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityCentralIndexKey_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Central Index Key</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityCentralIndexKey_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Central Index Key</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_DocumentType" xlink:type="locator" xlink:label="dei_DocumentType" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_DocumentType" xlink:to="dei_DocumentType_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_DocumentType_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Document Type</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_DocumentType_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Document Type</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_DocumentPeriodEndDate" xlink:type="locator" xlink:label="dei_DocumentPeriodEndDate" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_DocumentPeriodEndDate" xlink:to="dei_DocumentPeriodEndDate_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_DocumentPeriodEndDate_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Document Period End Date</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_DocumentPeriodEndDate_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Document Period End Date</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityRegistrantName" xlink:type="locator" xlink:label="dei_EntityRegistrantName" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityRegistrantName" xlink:to="dei_EntityRegistrantName_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityRegistrantName_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Registrant Name</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityRegistrantName_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Registrant Name</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityIncorporationStateCountryCode" xlink:type="locator" xlink:label="dei_EntityIncorporationStateCountryCode" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityIncorporationStateCountryCode" xlink:to="dei_EntityIncorporationStateCountryCode_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityIncorporationStateCountryCode_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Incorporation State Country Code</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityIncorporationStateCountryCode_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Incorporation State Country Code</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityFileNumber" xlink:type="locator" xlink:label="dei_EntityFileNumber" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityFileNumber" xlink:to="dei_EntityFileNumber_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityFileNumber_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity File Number</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityFileNumber_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity File Number</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityTaxIdentificationNumber" xlink:type="locator" xlink:label="dei_EntityTaxIdentificationNumber" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityTaxIdentificationNumber" xlink:to="dei_EntityTaxIdentificationNumber_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityTaxIdentificationNumber_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Tax Identification Number</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityTaxIdentificationNumber_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Tax Identification Number</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressAddressLine1" xlink:type="locator" xlink:label="dei_EntityAddressAddressLine1" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityAddressAddressLine1" xlink:to="dei_EntityAddressAddressLine1_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressAddressLine1_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Address, Address Line One</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressAddressLine1_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Address, Address Line One</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressAddressLine2" xlink:type="locator" xlink:label="dei_EntityAddressAddressLine2" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityAddressAddressLine2" xlink:to="dei_EntityAddressAddressLine2_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressAddressLine2_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Address, Address Line Two</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressAddressLine2_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Address, Address Line Two</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressAddressLine3" xlink:type="locator" xlink:label="dei_EntityAddressAddressLine3" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityAddressAddressLine3" xlink:to="dei_EntityAddressAddressLine3_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressAddressLine3_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Address, Address Line Three</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressAddressLine3_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Address, Address Line Three</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressCityOrTown" xlink:type="locator" xlink:label="dei_EntityAddressCityOrTown" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityAddressCityOrTown" xlink:to="dei_EntityAddressCityOrTown_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressCityOrTown_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Address, City or Town</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressCityOrTown_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Address, City or Town</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressStateOrProvince" xlink:type="locator" xlink:label="dei_EntityAddressStateOrProvince" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityAddressStateOrProvince" xlink:to="dei_EntityAddressStateOrProvince_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressStateOrProvince_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Address, State or Province</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressStateOrProvince_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Address, State or Province</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressPostalZipCode" xlink:type="locator" xlink:label="dei_EntityAddressPostalZipCode" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityAddressPostalZipCode" xlink:to="dei_EntityAddressPostalZipCode_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressPostalZipCode_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Address, Postal Zip Code</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityAddressPostalZipCode_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Address, Postal Zip Code</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_CityAreaCode" xlink:type="locator" xlink:label="dei_CityAreaCode" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_CityAreaCode" xlink:to="dei_CityAreaCode_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_CityAreaCode_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">City Area Code</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_CityAreaCode_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">City Area Code</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_LocalPhoneNumber" xlink:type="locator" xlink:label="dei_LocalPhoneNumber" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_LocalPhoneNumber" xlink:to="dei_LocalPhoneNumber_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_LocalPhoneNumber_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Local Phone Number</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_LocalPhoneNumber_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Local Phone Number</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_WrittenCommunications" xlink:type="locator" xlink:label="dei_WrittenCommunications" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_WrittenCommunications" xlink:to="dei_WrittenCommunications_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_WrittenCommunications_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Written Communications</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_WrittenCommunications_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Written Communications</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_SolicitingMaterial" xlink:type="locator" xlink:label="dei_SolicitingMaterial" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_SolicitingMaterial" xlink:to="dei_SolicitingMaterial_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_SolicitingMaterial_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Soliciting Material</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_SolicitingMaterial_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Soliciting Material</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_PreCommencementTenderOffer" xlink:type="locator" xlink:label="dei_PreCommencementTenderOffer" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_PreCommencementTenderOffer" xlink:to="dei_PreCommencementTenderOffer_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_PreCommencementTenderOffer_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Pre Commencement Tender Offer</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_PreCommencementTenderOffer_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Pre Commencement Tender Offer</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_PreCommencementIssuerTenderOffer" xlink:type="locator" xlink:label="dei_PreCommencementIssuerTenderOffer" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_PreCommencementIssuerTenderOffer" xlink:to="dei_PreCommencementIssuerTenderOffer_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_PreCommencementIssuerTenderOffer_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Pre Commencement Issuer Tender Offer</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_PreCommencementIssuerTenderOffer_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Pre Commencement Issuer Tender Offer</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_Security12bTitle" xlink:type="locator" xlink:label="dei_Security12bTitle" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_Security12bTitle" xlink:to="dei_Security12bTitle_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_Security12bTitle_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Security 12b Title</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_Security12bTitle_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Security 12b Title</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_TradingSymbol" xlink:type="locator" xlink:label="dei_TradingSymbol" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_TradingSymbol" xlink:to="dei_TradingSymbol_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_TradingSymbol_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Trading Symbol</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_TradingSymbol_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Trading Symbol</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_SecurityExchangeName" xlink:type="locator" xlink:label="dei_SecurityExchangeName" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_SecurityExchangeName" xlink:to="dei_SecurityExchangeName_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_SecurityExchangeName_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Security Exchange Name</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_SecurityExchangeName_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Security Exchange Name</link:label>
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityEmergingGrowthCompany" xlink:type="locator" xlink:label="dei_EntityEmergingGrowthCompany" />
+    <link:labelArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/concept-label" xlink:from="dei_EntityEmergingGrowthCompany" xlink:to="dei_EntityEmergingGrowthCompany_lbl" />
+    <link:label xml:lang="en-US" xlink:label="dei_EntityEmergingGrowthCompany_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/label">Entity Emerging Growth Company</link:label>
+    <link:label xml:lang="en-US" xlink:label="dei_EntityEmergingGrowthCompany_lbl" xlink:type="resource" xlink:role="http://www.xbrl.org/2003/role/terseLabel">Entity Emerging Growth Company</link:label>
+  </link:labelLink>
+</link:linkbase>
+</XBRL>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>EX-101.PRE
+<SEQUENCE>5
+<FILENAME>crm-20250527_pre.xml
+<DESCRIPTION>XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE
+<TEXT>
+<XBRL>
+<?xml version="1.0" encoding="us-ascii" standalone="yes"?>
+<!-- DFIN - https://www.dfinsolutions.com/ -->
+<!-- CTU Version: Release master Build:20241122.1 -->
+<!-- Creation date: 5/27/2025 3:42:37 PM Eastern Time -->
+<!-- Copyright (c) 2025 Donnelley Financial Solutions, Inc. All Rights Reserved. -->
+<link:linkbase
+    xmlns:link="http://www.xbrl.org/2003/linkbase"
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:xbrldt="http://xbrl.org/2005/xbrldt"
+    xsi:schemaLocation="http://www.xbrl.org/2003/linkbase http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd">
+  <link:roleRef roleURI="http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation" xlink:href="crm-20250527.xsd#Role_DocumentDocumentAndEntityInformation" xlink:type="simple" />
+  <link:presentationLink xlink:type="extended" xlink:role="http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation">
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_CoverAbstract" xlink:type="locator" xlink:label="dei_CoverAbstract" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_AmendmentFlag" xlink:type="locator" xlink:label="dei_AmendmentFlag" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_AmendmentFlag" order="22.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityCentralIndexKey" xlink:type="locator" xlink:label="dei_EntityCentralIndexKey" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityCentralIndexKey" order="23.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_DocumentType" xlink:type="locator" xlink:label="dei_DocumentType" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_DocumentType" order="25.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_DocumentPeriodEndDate" xlink:type="locator" xlink:label="dei_DocumentPeriodEndDate" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_DocumentPeriodEndDate" order="26.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityRegistrantName" xlink:type="locator" xlink:label="dei_EntityRegistrantName" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityRegistrantName" order="27.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityIncorporationStateCountryCode" xlink:type="locator" xlink:label="dei_EntityIncorporationStateCountryCode" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityIncorporationStateCountryCode" order="28.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityFileNumber" xlink:type="locator" xlink:label="dei_EntityFileNumber" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityFileNumber" order="29.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityTaxIdentificationNumber" xlink:type="locator" xlink:label="dei_EntityTaxIdentificationNumber" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityTaxIdentificationNumber" order="30.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressAddressLine1" xlink:type="locator" xlink:label="dei_EntityAddressAddressLine1" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityAddressAddressLine1" order="31.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressAddressLine2" xlink:type="locator" xlink:label="dei_EntityAddressAddressLine2" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityAddressAddressLine2" order="32.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressAddressLine3" xlink:type="locator" xlink:label="dei_EntityAddressAddressLine3" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityAddressAddressLine3" order="33.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressCityOrTown" xlink:type="locator" xlink:label="dei_EntityAddressCityOrTown" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityAddressCityOrTown" order="34.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressStateOrProvince" xlink:type="locator" xlink:label="dei_EntityAddressStateOrProvince" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityAddressStateOrProvince" order="35.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityAddressPostalZipCode" xlink:type="locator" xlink:label="dei_EntityAddressPostalZipCode" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityAddressPostalZipCode" order="36.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_CityAreaCode" xlink:type="locator" xlink:label="dei_CityAreaCode" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_CityAreaCode" order="37.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_LocalPhoneNumber" xlink:type="locator" xlink:label="dei_LocalPhoneNumber" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_LocalPhoneNumber" order="38.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_WrittenCommunications" xlink:type="locator" xlink:label="dei_WrittenCommunications" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_WrittenCommunications" order="39.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_SolicitingMaterial" xlink:type="locator" xlink:label="dei_SolicitingMaterial" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_SolicitingMaterial" order="40.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_PreCommencementTenderOffer" xlink:type="locator" xlink:label="dei_PreCommencementTenderOffer" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_PreCommencementTenderOffer" order="41.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_PreCommencementIssuerTenderOffer" xlink:type="locator" xlink:label="dei_PreCommencementIssuerTenderOffer" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_PreCommencementIssuerTenderOffer" order="42.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_Security12bTitle" xlink:type="locator" xlink:label="dei_Security12bTitle" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_Security12bTitle" order="43.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_TradingSymbol" xlink:type="locator" xlink:label="dei_TradingSymbol" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_TradingSymbol" order="44.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_SecurityExchangeName" xlink:type="locator" xlink:label="dei_SecurityExchangeName" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_SecurityExchangeName" order="45.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+    <link:loc xlink:href="https://xbrl.sec.gov/dei/2024/dei-2024.xsd#dei_EntityEmergingGrowthCompany" xlink:type="locator" xlink:label="dei_EntityEmergingGrowthCompany" />
+    <link:presentationArc xlink:type="arc" xlink:arcrole="http://www.xbrl.org/2003/arcrole/parent-child" xlink:from="dei_CoverAbstract" xlink:to="dei_EntityEmergingGrowthCompany" order="46.001" priority="2" use="optional" preferredLabel="http://www.xbrl.org/2003/role/terseLabel" />
+  </link:presentationLink>
+</link:linkbase>
+</XBRL>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>7
+<FILENAME>R1.htm
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+<html>
+<head>
+<title></title>
+<link rel="stylesheet" type="text/css" href="include/report.css">
+<script type="text/javascript" src="Show.js">/* Do Not Remove This Comment */</script><script type="text/javascript">
+							function toggleNextSibling (e) {
+							if (e.nextSibling.style.display=='none') {
+							e.nextSibling.style.display='block';
+							} else { e.nextSibling.style.display='none'; }
+							}</script>
+</head>
+<body>
+<span style="display: none;">v3.25.1</span><table class="report" border="0" cellspacing="2" id="id2">
+<tr>
+<th class="tl" colspan="1" rowspan="1"><div style="width: 200px;"><strong>Document and Entity Information<br></strong></div></th>
+<th class="th"><div>May 27, 2025</div></th>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_CoverAbstract', window );"><strong>Cover [Abstract]</strong></a></td>
+<td class="text">&#160;<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_AmendmentFlag', window );">Amendment Flag</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityCentralIndexKey', window );">Entity Central Index Key</a></td>
+<td class="text">0001108524<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_DocumentType', window );">Document Type</a></td>
+<td class="text">8-K<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_DocumentPeriodEndDate', window );">Document Period End Date</a></td>
+<td class="text">May 27,  2025<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityRegistrantName', window );">Entity Registrant Name</a></td>
+<td class="text">Salesforce, Inc.<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityIncorporationStateCountryCode', window );">Entity Incorporation State Country Code</a></td>
+<td class="text">DE<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityFileNumber', window );">Entity File Number</a></td>
+<td class="text">001-32224<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityTaxIdentificationNumber', window );">Entity Tax Identification Number</a></td>
+<td class="text">94-3320693<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressAddressLine1', window );">Entity Address, Address Line One</a></td>
+<td class="text">Salesforce Tower<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressAddressLine2', window );">Entity Address, Address Line Two</a></td>
+<td class="text">415 Mission Street<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressAddressLine3', window );">Entity Address, Address Line Three</a></td>
+<td class="text">3rd Fl<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressCityOrTown', window );">Entity Address, City or Town</a></td>
+<td class="text">San Francisco<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressStateOrProvince', window );">Entity Address, State or Province</a></td>
+<td class="text">CA<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityAddressPostalZipCode', window );">Entity Address, Postal Zip Code</a></td>
+<td class="text">94105<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_CityAreaCode', window );">City Area Code</a></td>
+<td class="text">(415)<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_LocalPhoneNumber', window );">Local Phone Number</a></td>
+<td class="text">901-7000<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_WrittenCommunications', window );">Written Communications</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_SolicitingMaterial', window );">Soliciting Material</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_PreCommencementTenderOffer', window );">Pre Commencement Tender Offer</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_PreCommencementIssuerTenderOffer', window );">Pre Commencement Issuer Tender Offer</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_Security12bTitle', window );">Security 12b Title</a></td>
+<td class="text">Common Stock, par value $0.001 per share<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_TradingSymbol', window );">Trading Symbol</a></td>
+<td class="text">CRM<span></span>
+</td>
+</tr>
+<tr class="ro">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_SecurityExchangeName', window );">Security Exchange Name</a></td>
+<td class="text">NYSE<span></span>
+</td>
+</tr>
+<tr class="re">
+<td class="pl" style="border-bottom: 0px;" valign="top"><a class="a" href="javascript:void(0);" onclick="Show.showAR( this, 'defref_dei_EntityEmergingGrowthCompany', window );">Entity Emerging Growth Company</a></td>
+<td class="text">false<span></span>
+</td>
+</tr>
+</table>
+<div style="display: none;">
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_AmendmentFlag">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_AmendmentFlag</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_CityAreaCode">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Area code of city</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_CityAreaCode</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_CoverAbstract">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Cover page.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_CoverAbstract</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:stringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_DocumentPeriodEndDate">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period. The format of the date is YYYY-MM-DD.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_DocumentPeriodEndDate</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:dateItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_DocumentType">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_DocumentType</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:submissionTypeItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressAddressLine1">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Address Line 1 such as Attn, Building Name, Street Name</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressAddressLine1</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressAddressLine2">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Address Line 2 such as Street or Suite number</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressAddressLine2</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressAddressLine3">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Address Line 3 such as an Office Park</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressAddressLine3</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressCityOrTown">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Name of the City or Town</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressCityOrTown</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressPostalZipCode">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Code for the postal or zip code</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressPostalZipCode</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityAddressStateOrProvince">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Name of the state or province.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityAddressStateOrProvince</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:stateOrProvinceItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityCentralIndexKey">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b-2<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityCentralIndexKey</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:centralIndexKeyItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityEmergingGrowthCompany">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Indicate if registrant meets the emerging growth company criteria.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b-2<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityEmergingGrowthCompany</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityFileNumber">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityFileNumber</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:fileNumberItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityIncorporationStateCountryCode">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Two-character EDGAR code representing the state or country of incorporation.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityIncorporationStateCountryCode</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:edgarStateCountryItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityRegistrantName">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b-2<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityRegistrantName</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_EntityTaxIdentificationNumber">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b-2<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_EntityTaxIdentificationNumber</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:employerIdItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_LocalPhoneNumber">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Local phone number for entity.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_LocalPhoneNumber</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:normalizedStringItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_PreCommencementIssuerTenderOffer">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 13e<br> -Subsection 4c<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_PreCommencementIssuerTenderOffer</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_PreCommencementTenderOffer">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 14d<br> -Subsection 2b<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_PreCommencementTenderOffer</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_Security12bTitle">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Title of a 12(b) registered security.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection b<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_Security12bTitle</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:securityTitleItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_SecurityExchangeName">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Name of the Exchange on which a security is registered.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 12<br> -Subsection d1-1<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_SecurityExchangeName</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:edgarExchangeCodeItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_SolicitingMaterial">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Exchange Act<br> -Number 240<br> -Section 14a<br> -Subsection 12<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_SolicitingMaterial</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_TradingSymbol">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Trading symbol of an instrument as listed on an exchange.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>No definition available.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_TradingSymbol</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>dei:tradingSymbolItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+<table border="0" cellpadding="0" cellspacing="0" class="authRefData" style="display: none;" id="defref_dei_WrittenCommunications">
+<tr><td class="hide"><a style="color: white;" href="javascript:void(0);" onclick="Show.hideAR();">X</a></td></tr>
+<tr><td><div class="body" style="padding: 2px;">
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">- Definition</a><div><p>Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.</p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ References</a><div style="display: none;"><p>Reference 1: http://www.xbrl.org/2003/role/presentationRef<br> -Publisher SEC<br> -Name Securities Act<br> -Number 230<br> -Section 425<br></p></div>
+<a href="javascript:void(0);" onclick="Show.toggleNext( this );">+ Details</a><div style="display: none;"><table border="0" cellpadding="0" cellspacing="0">
+<tr>
+<td><strong> Name:</strong></td>
+<td style="white-space:nowrap;">dei_WrittenCommunications</td>
+</tr>
+<tr>
+<td style="padding-right: 4px;white-space:nowrap;"><strong> Namespace Prefix:</strong></td>
+<td>dei_</td>
+</tr>
+<tr>
+<td><strong> Data Type:</strong></td>
+<td>xbrli:booleanItemType</td>
+</tr>
+<tr>
+<td><strong> Balance Type:</strong></td>
+<td>na</td>
+</tr>
+<tr>
+<td><strong> Period Type:</strong></td>
+<td>duration</td>
+</tr>
+</table></div>
+</div></td></tr>
+</table>
+</div>
+</body>
+</html>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>8
+<FILENAME>Show.js
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+// Edgar(tm) Renderer was created by staff of the U.S. Securities and Exchange Commission.  Data and content created by government employees within the scope of their employment are not subject to domestic copyright protection. 17 U.S.C. 105.
+var Show={};Show.LastAR=null,Show.showAR=function(a,r,w){if(Show.LastAR)Show.hideAR();var e=a;while(e&&e.nodeName!='TABLE')e=e.nextSibling;if(!e||e.nodeName!='TABLE'){var ref=((window)?w.document:document).getElementById(r);if(ref){e=ref.cloneNode(!0);
+e.removeAttribute('id');a.parentNode.appendChild(e)}}
+if(e)e.style.display='block';Show.LastAR=e};Show.hideAR=function(){Show.LastAR.style.display='none'};Show.toggleNext=function(a){var e=a;while(e.nodeName!='DIV')e=e.nextSibling;if(!e.style){}else if(!e.style.display){}else{var d,p_;if(e.style.display=='none'){d='block';p='-'}else{d='none';p='+'}
+e.style.display=d;if(a.textContent){a.textContent=p+a.textContent.substring(1)}else{a.innerText=p+a.innerText.substring(1)}}}
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>9
+<FILENAME>report.css
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+/* Updated 2009-11-04 */
+/* v2.2.0.24 */
+
+/* DefRef Styles */
+.report table.authRefData{
+	background-color: #def;
+	border: 2px solid #2F4497;
+	font-size: 1em;
+	position: absolute;
+}
+
+.report table.authRefData a {
+	display: block;
+	font-weight: bold;
+}
+
+.report table.authRefData p {
+	margin-top: 0px;
+}
+
+.report table.authRefData .hide {
+	background-color: #2F4497;
+	padding: 1px 3px 0px 0px;
+	text-align: right;
+}
+
+.report table.authRefData .hide a:hover {
+	background-color: #2F4497;
+}
+
+.report table.authRefData .body {
+	height: 150px;
+	overflow: auto;
+	width: 400px;
+}
+
+.report table.authRefData table{
+	font-size: 1em;
+}
+
+/* Report Styles */
+.pl a, .pl a:visited {
+	color: black;
+	text-decoration: none;
+}
+
+/* table */
+.report {
+	background-color: white;
+	border: 2px solid #acf;
+	clear: both;
+	color: black;
+	font: normal 8pt Helvetica, Arial, san-serif;
+	margin-bottom: 2em;
+}
+
+.report hr {
+	border: 1px solid #acf;
+}
+
+/* Top labels */
+.report th {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+	text-align: center;
+}
+
+.report th.void	{
+	background-color: transparent;
+	color: #000000;
+	font: bold 10pt Helvetica, Arial, san-serif;
+	text-align: left;
+}
+
+.report .pl {
+	text-align: left;
+	vertical-align: top;
+	white-space: normal;
+	width: 200px;
+	white-space: normal; /* word-wrap: break-word; */
+}
+
+.report td.pl a.a {
+	cursor: pointer;
+	display: block;
+	width: 200px;
+	overflow: hidden;
+}
+
+.report td.pl div.a {
+	width: 200px;
+}
+
+.report td.pl a:hover {
+	background-color: #ffc;
+}
+
+/* Header rows... */
+.report tr.rh {
+	background-color: #acf;
+	color: black;
+	font-weight: bold;
+}
+
+/* Calendars... */
+.report .rc {
+	background-color: #f0f0f0;
+}
+
+/* Even rows... */
+.report .re, .report .reu {
+	background-color: #def;
+}
+
+.report .reu td {
+	border-bottom: 1px solid black;
+}
+
+/* Odd rows... */
+.report .ro, .report .rou {
+	background-color: white;
+}
+
+.report .rou td {
+	border-bottom: 1px solid black;
+}
+
+.report .rou table td, .report .reu table td {
+	border-bottom: 0px solid black;
+}
+
+/* styles for footnote marker */
+.report .fn {
+	white-space: nowrap;
+}
+
+/* styles for numeric types */
+.report .num, .report .nump {
+	text-align: right;
+	white-space: nowrap;
+}
+
+.report .nump {
+	padding-left: 2em;
+}
+
+.report .nump {
+	padding: 0px 0.4em 0px 2em;
+}
+
+/* styles for text types */
+.report .text {
+	text-align: left;
+	white-space: normal;
+}
+
+.report .text .big {
+	margin-bottom: 1em;
+	width: 17em;
+}
+
+.report .text .more {
+	display: none;
+}
+
+.report .text .note {
+	font-style: italic;
+	font-weight: bold;
+}
+
+.report .text .small {
+	width: 10em;
+}
+
+.report sup {
+	font-style: italic;
+}
+
+.report .outerFootnotes {
+	font-size: 1em;
+}
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>11
+<FILENAME>FilingSummary.xml
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+<XML>
+<?xml version='1.0' encoding='utf-8'?>
+<FilingSummary>
+  <Version>3.25.1</Version>
+  <ProcessingTime/>
+  <ReportFormat>html</ReportFormat>
+  <ContextCount>1</ContextCount>
+  <ElementCount>24</ElementCount>
+  <EntityCount>1</EntityCount>
+  <FootnotesReported>false</FootnotesReported>
+  <SegmentCount>0</SegmentCount>
+  <ScenarioCount>0</ScenarioCount>
+  <TuplesReported>false</TuplesReported>
+  <UnitCount>0</UnitCount>
+  <MyReports>
+    <Report instance="d866821d8k.htm">
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <HtmlFileName>R1.htm</HtmlFileName>
+      <LongName>100000 - Document - Document and Entity Information</LongName>
+      <ReportType>Sheet</ReportType>
+      <Role>http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation</Role>
+      <ShortName>Document and Entity Information</ShortName>
+      <MenuCategory>Cover</MenuCategory>
+      <Position>1</Position>
+    </Report>
+    <Report>
+      <IsDefault>false</IsDefault>
+      <HasEmbeddedReports>false</HasEmbeddedReports>
+      <LongName>All Reports</LongName>
+      <ReportType>Book</ReportType>
+      <ShortName>All Reports</ShortName>
+    </Report>
+  </MyReports>
+  <InputFiles>
+    <File>crm-20250527.xsd</File>
+    <File>crm-20250527_lab.xml</File>
+    <File>crm-20250527_pre.xml</File>
+    <File doctype="8-K" isOnlyDei="true" original="d866821d8k.htm">d866821d8k.htm</File>
+  </InputFiles>
+  <SupplementalFiles/>
+  <BaseTaxonomies>
+    <BaseTaxonomy items="24">http://xbrl.sec.gov/dei/2024</BaseTaxonomy>
+  </BaseTaxonomies>
+  <HasPresentationLinkbase>true</HasPresentationLinkbase>
+  <HasCalculationLinkbase>false</HasCalculationLinkbase>
+</FilingSummary>
+</XML>
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>JSON
+<SEQUENCE>13
+<FILENAME>MetaLinks.json
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+{
+ "version": "2.2",
+ "instance": {
+  "d866821d8k.htm": {
+   "nsprefix": "crm",
+   "nsuri": "http://www.salesforce.com/20250527",
+   "dts": {
+    "schema": {
+     "local": [
+      "crm-20250527.xsd"
+     ],
+     "remote": [
+      "http://www.xbrl.org/2003/xbrl-instance-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xbrl-linkbase-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xl-2003-12-31.xsd",
+      "http://www.xbrl.org/2003/xlink-2003-12-31.xsd",
+      "http://www.xbrl.org/2005/xbrldt-2005.xsd",
+      "http://www.xbrl.org/dtr/type/nonNumeric-2009-12-16.xsd",
+      "http://www.xbrl.org/dtr/type/numeric-2009-12-16.xsd",
+      "https://www.xbrl.org/dtr/type/2022-03-31/types.xsd",
+      "https://xbrl.sec.gov/dei/2024/dei-2024.xsd",
+      "https://xbrl.sec.gov/naics/2024/naics-2024.xsd"
+     ]
+    },
+    "labelLink": {
+     "local": [
+      "crm-20250527_lab.xml"
+     ]
+    },
+    "presentationLink": {
+     "local": [
+      "crm-20250527_pre.xml"
+     ]
+    },
+    "inline": {
+     "local": [
+      "d866821d8k.htm"
+     ]
+    }
+   },
+   "keyStandard": 24,
+   "keyCustom": 0,
+   "axisStandard": 0,
+   "axisCustom": 0,
+   "memberStandard": 0,
+   "memberCustom": 0,
+   "hidden": {
+    "total": 2,
+    "http://xbrl.sec.gov/dei/2024": 2
+   },
+   "contextCount": 1,
+   "entityCount": 1,
+   "segmentCount": 0,
+   "elementCount": 25,
+   "unitCount": 0,
+   "baseTaxonomies": {
+    "http://xbrl.sec.gov/dei/2024": 24
+   },
+   "report": {
+    "R1": {
+     "role": "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation",
+     "longName": "100000 - Document - Document and Entity Information",
+     "shortName": "Document and Entity Information",
+     "isDefault": "true",
+     "groupType": "document",
+     "subGroupType": "",
+     "menuCat": "Cover",
+     "order": "1",
+     "firstAnchor": {
+      "contextRef": "duration_2025-05-27_to_2025-05-27",
+      "name": "dei:DocumentType",
+      "unitRef": null,
+      "xsiNil": "false",
+      "lang": "en-US",
+      "decimals": null,
+      "ancestors": [
+       "span",
+       "p",
+       "div",
+       "div",
+       "body",
+       "html"
+      ],
+      "reportCount": 1,
+      "baseRef": "d866821d8k.htm",
+      "first": true,
+      "unique": true
+     },
+     "uniqueAnchor": {
+      "contextRef": "duration_2025-05-27_to_2025-05-27",
+      "name": "dei:DocumentType",
+      "unitRef": null,
+      "xsiNil": "false",
+      "lang": "en-US",
+      "decimals": null,
+      "ancestors": [
+       "span",
+       "p",
+       "div",
+       "div",
+       "body",
+       "html"
+      ],
+      "reportCount": 1,
+      "baseRef": "d866821d8k.htm",
+      "first": true,
+      "unique": true
+     }
+    }
+   },
+   "tag": {
+    "dei_AmendmentFlag": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "AmendmentFlag",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Amendment Flag",
+        "terseLabel": "Amendment Flag",
+        "documentation": "Boolean flag that is true when the XBRL content amends previously-filed or accepted submission."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_CityAreaCode": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "CityAreaCode",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "City Area Code",
+        "terseLabel": "City Area Code",
+        "documentation": "Area code of city"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_CoverAbstract": {
+     "xbrltype": "stringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "CoverAbstract",
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Cover [Abstract]",
+        "terseLabel": "Cover [Abstract]",
+        "documentation": "Cover page."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentPeriodEndDate": {
+     "xbrltype": "dateItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "DocumentPeriodEndDate",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Period End Date",
+        "terseLabel": "Document Period End Date",
+        "documentation": "For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period. The format of the date is YYYY-MM-DD."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_DocumentType": {
+     "xbrltype": "submissionTypeItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "DocumentType",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Document Type",
+        "terseLabel": "Document Type",
+        "documentation": "The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressAddressLine1": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityAddressAddressLine1",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Address Line One",
+        "terseLabel": "Entity Address, Address Line One",
+        "documentation": "Address Line 1 such as Attn, Building Name, Street Name"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressAddressLine2": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityAddressAddressLine2",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Address Line Two",
+        "terseLabel": "Entity Address, Address Line Two",
+        "documentation": "Address Line 2 such as Street or Suite number"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressAddressLine3": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityAddressAddressLine3",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Address Line Three",
+        "terseLabel": "Entity Address, Address Line Three",
+        "documentation": "Address Line 3 such as an Office Park"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressCityOrTown": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityAddressCityOrTown",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, City or Town",
+        "terseLabel": "Entity Address, City or Town",
+        "documentation": "Name of the City or Town"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressPostalZipCode": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityAddressPostalZipCode",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, Postal Zip Code",
+        "terseLabel": "Entity Address, Postal Zip Code",
+        "documentation": "Code for the postal or zip code"
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityAddressStateOrProvince": {
+     "xbrltype": "stateOrProvinceItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityAddressStateOrProvince",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Address, State or Province",
+        "terseLabel": "Entity Address, State or Province",
+        "documentation": "Name of the state or province."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityCentralIndexKey": {
+     "xbrltype": "centralIndexKeyItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityCentralIndexKey",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Central Index Key",
+        "terseLabel": "Entity Central Index Key",
+        "documentation": "A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK."
+       }
+      }
+     },
+     "auth_ref": [
+      "r1"
+     ]
+    },
+    "dei_EntityEmergingGrowthCompany": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityEmergingGrowthCompany",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Emerging Growth Company",
+        "terseLabel": "Entity Emerging Growth Company",
+        "documentation": "Indicate if registrant meets the emerging growth company criteria."
+       }
+      }
+     },
+     "auth_ref": [
+      "r1"
+     ]
+    },
+    "dei_EntityFileNumber": {
+     "xbrltype": "fileNumberItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityFileNumber",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity File Number",
+        "terseLabel": "Entity File Number",
+        "documentation": "Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityIncorporationStateCountryCode": {
+     "xbrltype": "edgarStateCountryItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityIncorporationStateCountryCode",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Incorporation State Country Code",
+        "terseLabel": "Entity Incorporation State Country Code",
+        "documentation": "Two-character EDGAR code representing the state or country of incorporation."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_EntityRegistrantName": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityRegistrantName",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Registrant Name",
+        "terseLabel": "Entity Registrant Name",
+        "documentation": "The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC."
+       }
+      }
+     },
+     "auth_ref": [
+      "r1"
+     ]
+    },
+    "dei_EntityTaxIdentificationNumber": {
+     "xbrltype": "employerIdItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "EntityTaxIdentificationNumber",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Entity Tax Identification Number",
+        "terseLabel": "Entity Tax Identification Number",
+        "documentation": "The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS."
+       }
+      }
+     },
+     "auth_ref": [
+      "r1"
+     ]
+    },
+    "dei_LocalPhoneNumber": {
+     "xbrltype": "normalizedStringItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "LocalPhoneNumber",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Local Phone Number",
+        "terseLabel": "Local Phone Number",
+        "documentation": "Local phone number for entity."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_PreCommencementIssuerTenderOffer": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "PreCommencementIssuerTenderOffer",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Pre Commencement Issuer Tender Offer",
+        "terseLabel": "Pre Commencement Issuer Tender Offer",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r3"
+     ]
+    },
+    "dei_PreCommencementTenderOffer": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "PreCommencementTenderOffer",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Pre Commencement Tender Offer",
+        "terseLabel": "Pre Commencement Tender Offer",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r5"
+     ]
+    },
+    "dei_Security12bTitle": {
+     "xbrltype": "securityTitleItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "Security12bTitle",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Security 12b Title",
+        "terseLabel": "Security 12b Title",
+        "documentation": "Title of a 12(b) registered security."
+       }
+      }
+     },
+     "auth_ref": [
+      "r0"
+     ]
+    },
+    "dei_SecurityExchangeName": {
+     "xbrltype": "edgarExchangeCodeItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "SecurityExchangeName",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Security Exchange Name",
+        "terseLabel": "Security Exchange Name",
+        "documentation": "Name of the Exchange on which a security is registered."
+       }
+      }
+     },
+     "auth_ref": [
+      "r2"
+     ]
+    },
+    "dei_SolicitingMaterial": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "SolicitingMaterial",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Soliciting Material",
+        "terseLabel": "Soliciting Material",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r4"
+     ]
+    },
+    "dei_TradingSymbol": {
+     "xbrltype": "tradingSymbolItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "TradingSymbol",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Trading Symbol",
+        "terseLabel": "Trading Symbol",
+        "documentation": "Trading symbol of an instrument as listed on an exchange."
+       }
+      }
+     },
+     "auth_ref": []
+    },
+    "dei_WrittenCommunications": {
+     "xbrltype": "booleanItemType",
+     "nsuri": "http://xbrl.sec.gov/dei/2024",
+     "localname": "WrittenCommunications",
+     "presentation": [
+      "http://www.salesforce.com//20250527/taxonomy/role/DocumentDocumentAndEntityInformation"
+     ],
+     "lang": {
+      "en-us": {
+       "role": {
+        "label": "Written Communications",
+        "terseLabel": "Written Communications",
+        "documentation": "Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act."
+       }
+      }
+     },
+     "auth_ref": [
+      "r6"
+     ]
+    }
+   }
+  }
+ },
+ "std_ref": {
+  "r0": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "b"
+  },
+  "r1": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "b-2"
+  },
+  "r2": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "12",
+   "Subsection": "d1-1"
+  },
+  "r3": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "13e",
+   "Subsection": "4c"
+  },
+  "r4": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "14a",
+   "Subsection": "12"
+  },
+  "r5": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Exchange Act",
+   "Number": "240",
+   "Section": "14d",
+   "Subsection": "2b"
+  },
+  "r6": {
+   "role": "http://www.xbrl.org/2003/role/presentationRef",
+   "Publisher": "SEC",
+   "Name": "Securities Act",
+   "Number": "230",
+   "Section": "425"
+  }
+ }
+}
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>ZIP
+<SEQUENCE>14
+<FILENAME>0001193125-25-126271-xbrl.zip
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+begin 644 0001193125-25-126271-xbrl.zip
+M4$L#!!0    ( &%!NUI;LFS^/0,  $\+   0    8W)M+3(P,C4P-3(W+GAS
+M9+U676_3,!1]1^(_7/($$HF;=&5:M X!8]*D,5 9B#?D.K>=A6,'V]G6?X_M
+M)%W:K:7;$'VIZWO/\;D?ON[AVYM2P!5JPY4<1VDRB  E4P67\W%4FY@:QGGT
+M]NCYL\,7<0S')Z?G$,.EM97)";F^ODZ*&9=&B=HZ!I,P51*(X\[_P\4W^-ZP
+MYS!!@=0@E-18U/"^YJ+(LT&VEZ99EJ1]F$;J^:"@%G,8D6R?.,<1#/.]+!_N
+MPY=/\#&P2+C@)?:AJEIH/K^T\)*]@@ Z5E*B$+B $RZI9)P*^-HI?@VGDB7P
+M3@B8>)AQ,@WJ*RR2EO7&%+EAEUC2Y\\ 7+ZDR:6CK,MQY!/1YN%FJD6B])P4
+M5A.[J) XI]AYH>8LZD'_CKN#<87P%K,$SJB9!E!G\>G9ZR&87CW%4(%FIC3#
+M4"*?E\$HV^\A"N1+1-!DD"5S=46<89W=V_G]462#P9"XCK NT=B#""Y_;4%X
+M\]0U1_^0.Y#K80"D!P<')%C7)!5V-8*6?40:8_"FUFH^K2V>*%T>XXS6PJ%J
+M^;NF@L\X%L'+=6J)TJ[XK'I8JN=HSVF)IJ(,'YALUU/W1>;$IN3'I[.OH=VB
+M(P\ "!W(RTII"TTCGBD6[L>6A/I?<5>'V&_%:18/T\2112#OU;VAB$">+*0K
+M[Z.$+'MC9R%F4P_[1>P7FTZ_O_,?G8'U.^WC/_#QIV]VBO_.3/@'2I0\?ZJ8
+MWF![?$TDY:R96\UR][K<(I_4F]U<\'D8;3UX?9"TIX8SJ93*AH/Z2FA5<3E3
+M[9;;]$V<=YT\P1F$ 993S;02N'W,D4JK"K7E;L[?7H:&X%+C;!RY<1]W8^:G
+MH-/$C9G.XP[_ZNWR9N(@*,YNU758RZT'GWDS>+M[+ZE84OMN&$?&I5WT;N?_
+MC;;2^-!H'<2XZ1Z*MCGH+SVO!\?NS[EP'N 7WR:GV]Z'Y0-!++U14I6+1N:Q
+M8K5_A;KO=[+X*)VXQ:GK+%T&81%P]Y),G/O/G=R7,CNA!;K_;SRT;SKP'_?W
+MKF/H+ZDLH*&#'M\A62=9YZ\-%I_E45@S*E@MEFEOP:W'-N!ZP79'WBK;C&MW
+MNY)UUYBLW^-VIW_?FZUFWKB??P!02P,$%     @ 84&[6B9OC<*:!@  N$D
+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
+MI?$;Y%8)QM2L3 Z6;P0OXZFP.4_%?*96$!ZY\/^I<U.'K]<"U"MXAA1LU-6
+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
+M4$L! A0#%     @ 84&[6ENR;/X] P  3PL  !               ( !
+M &-R;2TR,#(U,#4R-RYX<V102P$"% ,4    " !A0;M:)F^-PIH&  "X20
+M%               @ %K P  8W)M+3(P,C4P-3(W7VQA8BYX;6Q02P$"% ,4
+M    " !A0;M:R?*]?- $   %+@  %               @ $W"@  8W)M+3(P
+M,C4P-3(W7W!R92YX;6Q02P$"% ,4    " !A0;M:#KN3;P0/   M7@  #@
+M            @ $Y#P  9#@V-C@R,60X:RYH=&U02P$"% ,4    " !A0;M:
+MO^AY]\$>  #E?P  $0              @ %I'@  9#@V-C@R,61E>#DY,2YH
+8=&U02P4&      4 !0 ] 0  63T
+
+end
+</TEXT>
+</DOCUMENT>
+<DOCUMENT>
+<TYPE>XML
+<SEQUENCE>15
+<FILENAME>d866821d8k_htm.xml
+<DESCRIPTION>IDEA: XBRL DOCUMENT
+<TEXT>
+<XML>
+<?xml version="1.0" encoding="utf-8"?>
+<xbrl
+  xmlns="http://www.xbrl.org/2003/instance"
+  xmlns:dei="http://xbrl.sec.gov/dei/2024"
+  xmlns:link="http://www.xbrl.org/2003/linkbase"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+    <link:schemaRef xlink:href="crm-20250527.xsd" xlink:type="simple"/>
+    <context id="duration_2025-05-27_to_2025-05-27">
+        <entity>
+            <identifier scheme="http://www.sec.gov/CIK">0001108524</identifier>
+        </entity>
+        <period>
+            <startDate>2025-05-27</startDate>
+            <endDate>2025-05-27</endDate>
+        </period>
+    </context>
+    <dei:AmendmentFlag contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-221">false</dei:AmendmentFlag>
+    <dei:EntityCentralIndexKey
+      contextRef="duration_2025-05-27_to_2025-05-27"
+      id="Hidden_dei_EntityCentralIndexKey">0001108524</dei:EntityCentralIndexKey>
+    <dei:DocumentType contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-232">8-K</dei:DocumentType>
+    <dei:DocumentPeriodEndDate contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-233">2025-05-27</dei:DocumentPeriodEndDate>
+    <dei:EntityRegistrantName contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-234">Salesforce, Inc.</dei:EntityRegistrantName>
+    <dei:EntityIncorporationStateCountryCode contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-235">DE</dei:EntityIncorporationStateCountryCode>
+    <dei:EntityFileNumber contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-236">001-32224</dei:EntityFileNumber>
+    <dei:EntityTaxIdentificationNumber contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-237">94-3320693</dei:EntityTaxIdentificationNumber>
+    <dei:EntityAddressAddressLine1 contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-238">Salesforce Tower</dei:EntityAddressAddressLine1>
+    <dei:EntityAddressAddressLine2 contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-239">415 Mission Street</dei:EntityAddressAddressLine2>
+    <dei:EntityAddressAddressLine3 contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-240">3rd Fl</dei:EntityAddressAddressLine3>
+    <dei:EntityAddressCityOrTown contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-241">San Francisco</dei:EntityAddressCityOrTown>
+    <dei:EntityAddressStateOrProvince contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-242">CA</dei:EntityAddressStateOrProvince>
+    <dei:EntityAddressPostalZipCode contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-243">94105</dei:EntityAddressPostalZipCode>
+    <dei:CityAreaCode contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-244">(415)</dei:CityAreaCode>
+    <dei:LocalPhoneNumber contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-245">901-7000</dei:LocalPhoneNumber>
+    <dei:WrittenCommunications contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-246">false</dei:WrittenCommunications>
+    <dei:SolicitingMaterial contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-247">false</dei:SolicitingMaterial>
+    <dei:PreCommencementTenderOffer contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-248">false</dei:PreCommencementTenderOffer>
+    <dei:PreCommencementIssuerTenderOffer contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-249">false</dei:PreCommencementIssuerTenderOffer>
+    <dei:Security12bTitle contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-250">Common Stock, par value $0.001 per share</dei:Security12bTitle>
+    <dei:TradingSymbol contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-251">CRM</dei:TradingSymbol>
+    <dei:SecurityExchangeName contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-252">NYSE</dei:SecurityExchangeName>
+    <dei:EntityEmergingGrowthCompany contextRef="duration_2025-05-27_to_2025-05-27" id="ixv-253">false</dei:EntityEmergingGrowthCompany>
+</xbrl>
+</XML>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

@@ -1,0 +1,11 @@
+company_id,name,ticker,type,homepage_url,ir_url
+PUB_AAPL,Apple Inc.,AAPL,public,https://www.apple.com,https://investor.apple.com
+PUB_MSFT,Microsoft Corporation,MSFT,public,https://www.microsoft.com,https://www.microsoft.com/en-us/investor
+PUB_GOOGL,Alphabet Inc.,GOOGL,public,https://abc.xyz,https://abc.xyz/investor
+PUB_AMZN,Amazon.com Inc.,AMZN,public,https://www.amazon.com,https://ir.aboutamazon.com
+PUB_NVDA,NVIDIA Corporation,NVDA,public,https://www.nvidia.com,https://investor.nvidia.com
+PUB_META,Meta Platforms Inc.,META,public,https://about.meta.com,https://investor.fb.com
+PUB_TSLA,Tesla Inc.,TSLA,public,https://www.tesla.com,https://ir.tesla.com
+PUB_NKE,Nike Inc.,NKE,public,https://www.nike.com,https://investors.nike.com
+PUB_DIS,The Walt Disney Company,DIS,public,https://thewaltdisneycompany.com,https://thewaltdisneycompany.com/investor-relations
+PUB_CRM,Salesforce Inc.,CRM,public,https://www.salesforce.com,https://investor.salesforce.com

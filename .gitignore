@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+venv/
+env/
+.env
+
+# Testing
+coverage
+.nyc_output
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Misc
+.DS_Store
+*.log
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+memgraph_data/
+memgraph_log/
+data/chroma_db/

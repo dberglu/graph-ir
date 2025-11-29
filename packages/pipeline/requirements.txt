@@ -1,0 +1,9 @@
+sec-edgar-downloader
+beautifulsoup4
+pandas
+requests
+pydantic
+python-dotenv
+lxml
+neo4j
+openai
